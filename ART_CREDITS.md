@@ -1,15 +1,15 @@
 # 작품과 이미지 출처
 
-스마트 프레임에 들어 있는 작품 195점의 목록입니다. 원본 이미지는 모두 아래 기관이 CC0 또는 퍼블릭 도메인으로 표시해 공개한 것입니다. 이 앱은 아래 기관들과 관련이 없으며, 기관의 후원이나 보증을 받지 않았습니다.
+스마트 프레임에 들어 있는 작품 316점의 목록입니다. 원본 이미지는 모두 아래 기관이 CC0 또는 퍼블릭 도메인으로 표시해 공개한 것입니다. 이 앱은 아래 기관들과 관련이 없으며, 기관의 후원이나 보증을 받지 않았습니다.
 
 | 이미지 출처 | 표시된 권리 | 작품 수 |
 |---|---|---|
-| National Gallery of Art | CC0 | 66 |
+| National Gallery of Art | CC0 | 125 |
 | Wikimedia Commons | Public domain | 66 |
-| Cleveland Museum of Art | CC0 | 34 |
-| The Metropolitan Museum of Art | CC0 | 29 |
+| Cleveland Museum of Art | CC0 | 73 |
+| The Metropolitan Museum of Art | CC0 | 52 |
 
-화면에 맞게 크기를 줄였고, 일부는 그림 바깥에 찍힌 촬영 배경이나 표구 가장자리를 잘라 냈습니다. 작품 설명은 클리블랜드 미술관이 공개한 작품 해설을 바탕으로 썼습니다.
+화면에 맞게 크기를 줄였고, 일부는 그림 바깥에 찍힌 촬영 배경이나 표구 가장자리를 잘라 냈습니다. 작품 해설은 미술관이 공개한 작품 정보와 위키데이터에서 확인한 내용으로 직접 썼고, 옮겨 적거나 번역하지 않았습니다.
 
 ## 르네상스
 
@@ -28,11 +28,18 @@
 | 수태고지<br>*The Annunciation* | 얀 판에이크<br>Jan van Eyck | 1434–1436년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/46) · CC0 |
 | 톨레도 풍경<br>*View of Toledo* | 엘 그레코<br>El Greco | 1599–1600년경 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/436575) · CC0 |
 | 베르툼누스로 그린 루돌프 2세<br>*Rudolf II as Vertumnus* | 주세페 아르침볼도<br>Giuseppe Arcimboldo | 1591년 | 스코클로스테르성 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg) · Public domain |
-| 바벨탑<br>*The Tower of Babel* | 피터르 브뤼헐<br>Pieter Bruegel the Elder | 1563년 | 빈 미술사박물관 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Rotterdam)_-_Google_Art_Project_-_edited.jpg) · Public domain |
+| 바벨탑<br>*The Tower of Babel* | 피터르 브뤼헐<br>Pieter Bruegel the Elder | 1568년경 | 보이만스 판뵈닝언 미술관 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Rotterdam)_-_Google_Art_Project_-_edited.jpg) · Public domain |
 | 추수하는 사람들<br>*The Harvesters* | 피터르 브뤼헐<br>Pieter Bruegel the Elder | 1565년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/435809) · CC0 |
 | 눈 속의 사냥꾼<br>*The Hunters in the Snow* | 피터르 브뤼헐<br>Pieter Bruegel the Elder | 1565년 | 빈 미술사박물관 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg) · Public domain |
 | 대사들<br>*The Ambassadors* | 한스 홀바인<br>Hans Holbein the Younger | 1533년 | 런던 내셔널 갤러리 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg) · Public domain |
 | 어린 에드워드 6세<br>*Edward VI as a Child* | 한스 홀바인<br>Hans Holbein the Younger | 1538년 추정 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/71) · CC0 |
+| 엘레오노라 디 톨레도<br>*Eleonora di Toledo* | 아뇰로 브론치노<br>Agnolo Bronzino | 1560년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/46106) · CC0 |
+| 토비아와 천사<br>*Tobias and the Angel* | 필리피노 리피<br>Filippino Lippi | 1475–1480년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/370) · CC0 |
+| 붉은 옷을 입은 젊은이<br>*Portrait of a Young Man in Red* | 조반니 벨리니<br>Giovanni Bellini | 1480년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/36) · CC0 |
+| 화살을 든 남자의 초상<br>*Portrait of a Man with an Arrow* | 한스 멤링<br>Hans Memling | 1470–1475년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/49) · CC0 |
+| 작센의 공주<br>*A Princess of Saxony* | 루카스 크라나흐<br>Lucas Cranach the Elder | 1517년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/33751) · CC0 |
+| 성 게오르기우스와 용<br>*Saint George and the Dragon* | 로히어르 판데르베이던<br>Rogier van der Weyden | 1432–1435년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/50662) · CC0 |
+| 줄리아노 데 메디치<br>*Giuliano de' Medici* | 산드로 보티첼리<br>Sandro Botticelli | 1478–1480년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/41671) · CC0 |
 
 ## 바로크·로코코
 
@@ -67,6 +74,21 @@
 | 틸레만 로스테르만의 초상<br>*Portrait of Tieleman Roosterman* | 프란스 할스<br>Frans Hals | 1634년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1999.173) · CC0 |
 | 하를럼 시민 경비대원의 초상<br>*Portrait of a Member of the Haarlem Civic Guard* | 프란스 할스<br>Frans Hals | 1636–1638년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/75) · CC0 |
 | 네덜란드의 안뜰<br>*A Dutch Courtyard* | 피터르 더호흐<br>Pieter de Hooch | 1658–1660년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/63) · CC0 |
+| 아스파라거스와 붉은 커런트가 있는 정물<br>*Still Life with Asparagus and Red Currants* | 아드리안 코르터<br>Adriaen Coorte | 1696년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/125313) · CC0 |
+| 유리 화병의 꽃다발<br>*Bouquet of Flowers in a Glass Vase* | 암브로시우스 보스하르트<br>Ambrosius Bosschaert | 1621년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/94743) · CC0 |
+| 곤충과 달팽이에 둘러싸인 꽃 정물<br>*Still Life with Flowers Surrounded by Insects and a Snail* | 클라라 페이터르스<br>Clara Peeters | 1610년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/217102) · CC0 |
+| 바느질하는 여인<br>*The Needlewoman* | 디에고 벨라스케스<br>Diego Velázquez | 1640–1650년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/88) · CC0 |
+| 배를 탄 하얀 푸들<br>*White Poodle in a Punt* | 조지 스터브스<br>George Stubbs | 1780년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/110281) · CC0 |
+| 구혼자의 방문<br>*The Suitor's Visit* | 헤라르트 테르보르흐<br>Gerard ter Borch the Younger | 1658년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/65) · CC0 |
+| 삼각모를 쓴 젊은 여인<br>*Young Lady in a Tricorn Hat* | 조반니 바티스타 티에폴로<br>Giovanni Battista Tiepolo | 1755–1760년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/41692) · CC0 |
+| 로마 판테온의 내부<br>*Interior of the Pantheon, Rome* | 조반니 파올로 파니니<br>Giovanni Paolo Panini | 1747년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1974.39) · CC0 |
+| 꽃이 있는 화병<br>*Vase of Flowers* | 얀 다비츠 더 헤임<br>Jan Davidsz de Heem | 1660년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/46097) · CC0 |
+| 그네<br>*The Swing* | 장오노레 프라고나르<br>Jean Honoré Fragonard | 1775–1780년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/46116) · CC0 |
+| 무화과와 빵이 있는 정물<br>*Still Life with Figs and Bread* | 루이스 멜렌데스<br>Luis Meléndez | 1770년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/111627) · CC0 |
+| 류트 연주자<br>*The Lute Player* | 오라치오 젠틸레스키<br>Orazio Gentileschi | 1612–1620년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/46434) · CC0 |
+| 폴란드 귀족<br>*A Polish Nobleman* | 렘브란트 판레인<br>Rembrandt van Rijn | 1637년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/85) · CC0 |
+| 풍차<br>*The Mill* | 렘브란트 판레인<br>Rembrandt van Rijn | 1645–1648년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/1201) · CC0 |
+| 카네이션을 든 여인<br>*A Woman Holding a Pink* | 렘브란트 판레인<br>Rembrandt van Rijn | 1656년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/82) · CC0 |
 
 ## 낭만주의·사실주의
 
@@ -95,6 +117,20 @@
 | 나이아가라<br>*Niagara* | 프레더릭 에드윈 처치<br>Frederic Edwin Church | 1857년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/166436) · CC0 |
 | 안데스의 심장<br>*Heart of the Andes* | 프레더릭 에드윈 처치<br>Frederic Edwin Church | 1859년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/10481) · CC0 |
 | 황야의 황혼<br>*Twilight in the Wilderness* | 프레더릭 에드윈 처치<br>Frederic Edwin Church | 1860년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1965.233) · CC0 |
+| 평화로운 왕국<br>*Peaceable Kingdom* | 에드워드 힉스<br>Edward Hicks | 1834년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/59908) · CC0 |
+| 폰테호스 후작 부인<br>*The Marquesa de Pontejos* | 프란시스코 고야<br>Francisco Goya | 1786년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/92) · CC0 |
+| 창 너머로 본 나폴리<br>*A View of Naples through a Window* | 프란츠 루트비히 카텔<br>Franz Ludwig Catel | 1824년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1994.198) · CC0 |
+| 달빛 아래 석탄을 나르는 사람들<br>*Keelmen Heaving in Coals by Moonlight* | 윌리엄 터너<br>J. M. W. Turner | 1835년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/1225) · CC0 |
+| 무아테시에 부인<br>*Madame Moitessier* | 장오귀스트도미니크 앵그르<br>Jean-Auguste-Dominique Ingres | 1851년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/32696) · CC0 |
+| 코로의 작업실<br>*Corot's Studio: Woman Seated Before an Easel, a Mandolin in her Hand* | 장바티스트카미유 코로<br>Jean-Baptiste-Camille Corot | 1868년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/1148) · CC0 |
+| 솔즈베리 대성당<br>*Salisbury Cathedral from Lower Marsh Close* | 존 컨스터블<br>John Constable | 1820년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/115) · CC0 |
+| 오래된 바이올린<br>*The Old Violin* | 존 프레더릭 피토<br>John Frederick Peto | 1890년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/54191) · CC0 |
+| 지친 이삭 줍는 여인<br>*The Tired Gleaner* | 쥘 브르통<br>Jules Breton | 1880년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1915.721) · CC0 |
+| 사과꽃<br>*Apple Blossoms* | 마틴 존슨 헤드<br>Martin Johnson Heade | 1873년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1915.687) · CC0 |
+| 베네치아 총독궁<br>*The Doge's Palace, Venice* | 리처드 파크스 보닝턴<br>Richard Parkes Bonington | 1826년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1985.56) · CC0 |
+| 가을 숲길<br>*Autumn, a Wood Path* | 샌퍼드 로빈슨 기퍼드<br>Sanford Robinson Gifford | 1876년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1922.220) · CC0 |
+| 비글린 형제의 조정 경기<br>*The Biglin Brothers Racing* | 토머스 에이킨스<br>Thomas Eakins | 1872년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/42848) · CC0 |
+| 가을<br>*Autumn* | 윈즐로 호머<br>Winslow Homer | 1877년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/66420) · CC0 |
 
 ## 인상주의
 
@@ -149,6 +185,26 @@
 | 장미<br>*Roses* | 페데르 세베린 크뢰위에르<br>Peder Severin Krøyer | 1893년 | 스카겐 미술관 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P.S._Kr%C3%B8yer_-_Roses._Marie_Kr%C3%B8yer_seated_in_the_deckchair_in_the_garden_by_Mrs_Bendsen%27s_house_-_Google_Art_Project.jpg) · Public domain |
 | 스카겐 남쪽 해변의 여름 저녁<br>*Summer Evening on Skagen's Southern Beach* | 페데르 세베린 크뢰위에르<br>Peder Severin Krøyer | 1893년 | 스카겐 미술관 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P.S._Kr%C3%B8yer_-_Summer_evening_on_Skagen%27s_Beach._Anna_Ancher_and_Marie_Kr%C3%B8yer_walking_together._-_Google_Art_Project.jpg) · Public domain |
 | 해변 산책<br>*Walk on the Beach* | 호아킨 소로야<br>Joaquín Sorolla | 1909년 | 소로야 미술관 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg) · Public domain |
+| 브뇌나동의 첫눈<br>*First Snow at Veneux-Nadon* | 알프레드 시슬레<br>Alfred Sisley | 1878년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/62641) · CC0 |
+| 클로드 모네<br>*Claude Monet* | 오귀스트 르누아르<br>Auguste Renoir | 1872년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/66433) · CC0 |
+| 무용수<br>*The Dancer* | 오귀스트 르누아르<br>Auguste Renoir | 1874년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/1211) · CC0 |
+| 고양이를 안은 여인<br>*Woman with a Cat* | 오귀스트 르누아르<br>Auguste Renoir | 1875년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/37637) · CC0 |
+| 작약<br>*Peonies* | 베르트 모리조<br>Berthe Morisot | 1869년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/89682) · CC0 |
+| 앵무새와 함께 있는 화가의 딸<br>*The Artist's Daughter with a Parakeet* | 베르트 모리조<br>Berthe Morisot | 1890년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/46525) · CC0 |
+| 꽃 핀 과수원, 루브시엔<br>*Orchard in Bloom, Louveciennes* | 카미유 피사로<br>Camille Pissarro | 1872년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/52195) · CC0 |
+| 밀짚모자를 쓴 농촌 소녀<br>*Peasant Girl with a Straw Hat* | 카미유 피사로<br>Camille Pissarro | 1881년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/155712) · CC0 |
+| 숄스 제도의 양귀비<br>*Poppies, Isles of Shoals* | 차일드 해섬<br>Childe Hassam | 1891년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/103172) · CC0 |
+| 아르장퇴유의 화가의 정원<br>*The Artist's Garden in Argenteuil (A Corner of the Garden with Dahlias)* | 클로드 모네<br>Claude Monet | 1873년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/72138) · CC0 |
+| 경마<br>*The Races* | 에드가르 드가<br>Edgar Degas | 1871–1872년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/1157) · CC0 |
+| 다림질하는 여인<br>*Woman Ironing* | 에드가르 드가<br>Edgar Degas | 1876–1887년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/53532) · CC0 |
+| 네 명의 무용수<br>*Four Dancers* | 에드가르 드가<br>Edgar Degas | 1899년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/46597) · CC0 |
+| 작약을 든 젊은 여인<br>*Young Woman with Peonies* | 프레데리크 바지유<br>Frédéric Bazille | 1870년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/61356) · CC0 |
+| 프티 젠빌리에 정원의 다알리아<br>*Dahlias, Garden at Petit Gennevilliers* | 귀스타브 카유보트<br>Gustave Caillebotte | 1893년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/110067) · CC0 |
+| 바닷가(7월)<br>*Seaside (July: Specimen of a Portrait)* | 제임스 티소<br>James Tissot | 1878년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1980.288) · CC0 |
+| 창가의 젊은 여인<br>*Young Girl at a Window* | 메리 커샛<br>Mary Cassatt | 1883–1884년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/97663) · CC0 |
+| 오월의 밤<br>*May Night* | 윌러드 메트캐프<br>Willard Leroy Metcalf | 1906년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/195805) · CC0 |
+| 일본 개 타마<br>*Tama, the Japanese Dog* | 에두아르 마네<br>Édouard Manet | 1875년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/92997) · CC0 |
+| 크리스털 화병의 꽃<br>*Flowers in a Crystal Vase* | 에두아르 마네<br>Édouard Manet | 1882년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/52181) · CC0 |
 
 ## 후기 인상주의
 
@@ -189,6 +245,14 @@
 | 이아 오라나 마리아<br>*Ia Orana Maria (Hail Mary)* | 폴 고갱<br>Paul Gauguin | 1891년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/438821) · CC0 |
 | 《레벤망》을 읽는 화가의 아버지<br>*The Artist's Father, Reading "L'Événement"* | 폴 세잔<br>Paul Cézanne | 1866년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/52085) · CC0 |
 | 빨간 조끼를 입은 소년<br>*Boy in a Red Waistcoat* | 폴 세잔<br>Paul Cézanne | 1888–1890년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/93044) · CC0 |
+| 옹플뢰르의 등대<br>*The Lighthouse at Honfleur* | 조르주 쇠라<br>Georges Seurat | 1886년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/61383) · CC0 |
+| 적도의 정글<br>*The Equatorial Jungle* | 앙리 루소<br>Henri Rousseau | 1909년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/46688) · CC0 |
+| 분홍 구름<br>*The Pink Cloud* | 앙리에드몽 크로스<br>Henri-Edmond Cross | 1896년경 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/2020.106) · CC0 |
+| 화병의 꽃<br>*Flowers in a Vase* | 오딜롱 르동<br>Odilon Redon | 1910년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/52200) · CC0 |
+| 아를캥<br>*Harlequin* | 폴 세잔<br>Paul Cézanne | 1888–1890년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/66405) · CC0 |
+| 페퍼민트 병<br>*The Peppermint Bottle* | 폴 세잔<br>Paul Cézanne | 1893–1895년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/46579) · CC0 |
+| 사과와 복숭아가 있는 정물<br>*Still Life with Apples and Peaches* | 폴 세잔<br>Paul Cézanne | 1905년경 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/45986) · CC0 |
+| 춤추는 브르타뉴 소녀들, 퐁타방<br>*Breton Girls Dancing, Pont-Aven* | 폴 고갱<br>Paul Gauguin | 1888년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/61369) · CC0 |
 
 ## 20세기 초
 
@@ -211,6 +275,11 @@
 | 눈 속의 시베리아 개<br>*Siberian Dogs in the Snow* | 프란츠 마르크<br>Franz Marc | 1909–1910년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/62640) · CC0 |
 | 노는 족제비들<br>*Weasels at Play* | 프란츠 마르크<br>Franz Marc | 1911년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/121096) · CC0 |
 | 푸른 말 I<br>*Blue Horse I* | 프란츠 마르크<br>Franz Marc | 1911년 | 렌바흐하우스 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Franz_Marc_Blaues_Pferd_1911.jpg) · Public domain |
+| 무르나우<br>*Murnau* | 알렉세이 폰 야블렌스키<br>Alexej von Jawlensky | 1910년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/54131) · CC0 |
+| 농샬루아르(휴식)<br>*Nonchaloir (Repose)* | 존 싱어 사전트<br>John Singer Sargent | 1911년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/35080) · CC0 |
+| 클로버 에이스와 다이아몬드 4<br>*Ace of Clubs and Four of Diamonds* | 후안 그리스<br>Juan Gris | 1915년 | 워싱턴 국립미술관 | [National Gallery of Art](https://www.nga.gov/artworks/163527) · CC0 |
+| 빨강, 노랑, 파랑의 구성<br>*Composition with Red, Yellow, and Blue* | 피트 몬드리안<br>Piet Mondrian | 1927년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1967.215) · CC0 |
+| 스트란가데, 햇빛<br>*Strandgade, Sunshine* | 빌헬름 함메르쇠이<br>Vilhelm Hammershøi | 1906년경 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/2023.38) · CC0 |
 
 ## 한국 미술
 
@@ -226,6 +295,24 @@
 | 호랑이 가족도<br>*Tiger Family* | 작자 미상<br>Unknown artist | 19세기 말 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1997.148) · CC0 |
 | 관료 초상<br>*Portrait of a Government Official* | 채용신<br>Chae Yongshin | 1921년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/2020.259) · CC0 |
 | 구룡폭포<br>*Nine-Dragon Falls* | 한운평<br>Han Unpyeong | 19세기 말 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1915.215) · CC0 |
+| 해돋이와 매<br>*Hawk at sunrise* | 정홍래<br>Jeong Hongrae | 18세기 후반–19세기 전반 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/860960) · CC0 |
+| 비 오는 산수<br>*Rainy Landscape* | 김수규<br>Kim Su-gyu | 18세기 말 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/73188) · CC0 |
+| 나비와 모란<br>*Butterflies and Peonies* | 남계우<br>Nam Gye-u | 19세기 중후반 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/45063) · CC0 |
+| 관리들의 모임<br>*Gathering of government officials* | 작자 미상<br>Unknown artist | 1551년경 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/74448) · CC0 |
+| 달빛 아래 대나무<br>*Bamboo in Moonlight* | 작자 미상<br>Unknown artist | 16세기 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1987.186) · CC0 |
+| 윤동섬 초상<br>*Portrait of Yun Dongseom (1710–1795)* | 작자 미상<br>Unknown artist | 1790–1805년경 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/656430) · CC0 |
+| 산신도<br>*Mountain God with Tiger and Attendants* | 작자 미상<br>Unknown artist | 1874년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/676034) · CC0 |
+| 영월당 응진 대사 진영<br>*Portrait of the Great Master Yeongwoldang Eungjin* | 작자 미상<br>Unknown artist | 18세기 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1990.16) · CC0 |
+| 노니는 호랑이와 표범<br>*Tigers and Leopard Frolicking* | 작자 미상<br>Unknown artist | 18세기 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1998.292) · CC0 |
+| 조재호 초상<br>*Cho Jae-ho from Punhyang Cho Family* | 작자 미상<br>Unknown artist | 19세기 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1999.15.2) · CC0 |
+| 산수<br>*Landscape* | 작자 미상<br>Unknown artist | 19세기 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1915.217) · CC0 |
+| 나들이 가는 여인들<br>*Genre Painting: Women on an Outing* | 작자 미상<br>Unknown artist | 19세기 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/955314) · CC0 |
+| 관리 초상<br>*Portrait of an Official* | 작자 미상<br>Unknown artist | 19세기 초 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1999.45) · CC0 |
+| 포도와 다람쥐<br>*Grapevine and Squirrels* | 작자 미상<br>Unknown artist | 19세기 초 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/40447) · CC0 |
+| 갈대와 백로<br>*Egret and Reeds* | 양기훈<br>Yang Ki-hun | 19세기 말 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/2015.509) · CC0 |
+| 겨울 산수<br>*Winter Landscape* | 여설<br>Yeoseol | 16세기 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1986.45) · CC0 |
+| 바람에 흔들리는 대나무<br>*Bamboo in the Wind* | 이정<br>Yi Jeong | 17세기 초 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/50486) · CC0 |
+| 매화 가지<br>*Plum Branch* | 이유원<br>Yi Yu-won | 1888년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/40445) · CC0 |
 
 ## 중국·일본 미술
 
@@ -245,3 +332,37 @@
 | 작약<br>*Herbaceous Peony* | 운수평<br>Yun Shouping | 1685년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1967.192) · CC0 |
 | 봄 버드나무 아래 모인 새들<br>*Birds Gather under the Spring Willow* | 은굉<br>Yin Hong | 15세기 말–16세기 초 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1974.31) · CC0 |
 | 눈 속의 대나무<br>*Bamboo in Snow* | 홍범<br>Hong Fan | 1818년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/2023.161) · CC0 |
+| 벌레들의 축제<br>*Festival of Insects* | 보쿠사이(모방작)<br>After Motsurin Jōtō (Bokusai) | 에도 시대 (1615–1868년경) | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1988.16) · CC0 |
+| 제비와 연꽃<br>*Swallow and Lotus* | 목계(전칭)<br>Attributed to Muqi | 13세기 중반 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1981.34) · CC0 |
+| 달빛 아래 거니는 시인 임포<br>*The Poet Lin Bu Wandering in the Moonlight* | 두근<br>Du Jin | 15세기 말 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1954.582) · CC0 |
+| 히타치의 우시보리<br>*Ushibori in Hitachi Province* | 가쓰시카 호쿠사이<br>Katsushika Hokusai | 1830–1832년경 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/56132) · CC0 |
+| 노보토 해변<br>*Noboto Bay* | 가쓰시카 호쿠사이<br>Katsushika Hokusai | 1830–1832년경 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/56216) · CC0 |
+| 여름꽃<br>*Summer Flowers* | 기타가와 소세쓰<br>Kitagawa Sōsetsu | 17세기 중반 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1992.380) · CC0 |
+| 화장대 앞의 여인<br>*Woman at her dressing table* | 냉매<br>Leng Mei | 18세기 초 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/910543) · CC0 |
+| 뛰어오르는 잉어<br>*Leaping Carp* | 유절<br>Liu Jie | 명나라 (1368–1644년) | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1977.55) · CC0 |
+| 비바람 치는 강마을<br>*River Village in a Rainstorm* | 여문영<br>Lu Wenying | 1480–1507년경 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1970.76) · CC0 |
+| 구룡담<br>*Nine Dragon Pool* | 매청<br>Mei Qing | 1690년대 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1979.50) · CC0 |
+| 코끼리와 말, 토끼<br>*Elephant, Horse, and Hare* | 민정<br>Min Zhen | 1788년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1985.71.1) · CC0 |
+| 복숭아<br>*Peaches* | 민정<br>Min Zhen | 1788년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1985.71.9) · CC0 |
+| 강아지와 참새, 국화<br>*Puppies, Sparrows, and Chrysanthemums* | 나가사와 로세쓰<br>Nagasawa Rosetsu | 1792–1794년경 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1970.71.2) · CC0 |
+| 우산(虞山)의 숲과 골짜기<br>*Woods and Valleys of Mount Yu* | 예찬<br>Ni Zan | 1372년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/45636) · CC0 |
+| 친화이강의 추억<br>*Reminiscences of Qinhuai River* | 석도<br>Shitao | 1695년경 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1966.31.8) · CC0 |
+| 사노의 나루<br>*Crossing at Sano* | 다와라야 소타쓰 공방<br>Studio of Tawaraya Sōtatsu | 1600–1640년경 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1949.554) · CC0 |
+| 눈보라 속의 두 여인<br>*Two Women in a Storm* | 스즈키 하루노부<br>Suzuki Harunobu | 1764–1772년경 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/56791) · CC0 |
+| 모란<br>*Peonies* | 다테바야시 가게이<br>Tatebayashi Kagei | 18세기 중반 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1964.105) · CC0 |
+| 이세 이야기: 스미요시 해변<br>*The Beach at Sumiyoshi from the Tales of Ise* | 다와라야 소타쓰<br>Tawaraya Sōtatsu | 1634년경 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1951.398) · CC0 |
+| 스미다강의 놀잇배<br>*Pleasure Boat on the Sumida River* | 데이사이 호쿠바<br>Teisai Hokuba | 19세기 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1985.262) · CC0 |
+| 꽃가지 위의 새<br>*Bird on a Flowering Branch* | 작자 미상<br>Unknown artist | 12세기 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1985.371) · CC0 |
+| 모란<br>*Peonies* | 작자 미상<br>Unknown artist | 13세기 말 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1976.90) · CC0 |
+| 간바라의 밤눈<br>*Evening Snow at Kanbara* | 우타가와 히로시게<br>Utagawa Hiroshige | 1833–1834년경 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/56915) · CC0 |
+| 쇼노의 소나기<br>*Sudden Shower at Shōno* | 우타가와 히로시게<br>Utagawa Hiroshige | 1834–1835년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/36521) · CC0 |
+| 쓰치야마의 봄비<br>*Spring Rain at Tsuchiyama* | 우타가와 히로시게<br>Utagawa Hiroshige | 1834–1835년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/36971) · CC0 |
+| 부용꽃과 꾀꼬리<br>*A Black-Naped Oriole on a Stem of Rose Mallow* | 우타가와 히로시게<br>Utagawa Hiroshige | 1834년경 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/56796) · CC0 |
+| 눈 덮인 협곡<br>*Snowy Gorge* | 우타가와 히로시게<br>Utagawa Hiroshige | 1840년대경 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/56683) · CC0 |
+| 아사쿠사 긴류산<br>*Kinryūsan Temple at Asakusa* | 우타가와 히로시게<br>Utagawa Hiroshige | 1856년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/56689) · CC0 |
+| 고마가타도와 아즈마 다리<br>*Azuma Bridge from Komagatadō Temple* | 우타가와 히로시게<br>Utagawa Hiroshige | 1857년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/37282) · CC0 |
+| 오하시 다리와 아타케의 소나기<br>*Sudden Shower over Shin-Ōhashi Bridge and Atake* | 우타가와 히로시게<br>Utagawa Hiroshige | 1857년 | 메트로폴리탄 미술관 | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/55433) · CC0 |
+| 가을 풍경 속 메추라기와 참새<br>*Quails and Sparrows in an Autumn Scene* | 왕연<br>Wang Yuan | 1347년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1997.91) · CC0 |
+| 비파<br>*Pipa (Loquats)* | 허곡<br>Xugu | 1888–1889년경 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1999.6) · CC0 |
+| 매화와 대나무, 난초<br>*Plums, Bamboo, and Orchid* | 야마모토 바이이쓰<br>Yamamoto Baiitsu | 1834년 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1975.93) · CC0 |
+| 설경<br>*Snow Landscape* | 요사 부손<br>Yosa Buson | 1770년대 중반 | 클리블랜드 미술관 | [Cleveland Museum of Art](https://clevelandart.org/art/1997.111) · CC0 |
